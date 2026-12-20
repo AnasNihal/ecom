@@ -1,67 +1,26 @@
-# 🛒 Ecom — Full Stack E-commerce Web App
+# Ecom · Django product catalog
 
-A powerful and modern **E-commerce web application** built with:
+A learning project that combines Django templates with a Django REST Framework API. It covers product browsing, account management and serialization of product data.
 
-- 🔧 **Backend:** Python Django
-- 🎨 **Frontend:** React.js + Tailwind CSS
-- 🛠️ **Database:** SQLite/PostgreSQL
-- 🌐 **Authentication:** Django Auth / JWT (customizable)
-- 💳 **Checkout:** Placeholder for payment integration (Razorpay/Stripe)
+## Code tour
 
----
+- [Models](eapp/models.py) define products, categories and profiles.
+- [Views](eapp/views.py) handle account actions and product requests.
+- [Serializers](eapp/serializers.py) define the API representation of a product.
 
-## 📸 Preview
-
-![Ecom Preview](link-to-screenshot.png) <!-- Upload screenshot to repo or use external link -->
-
----
-
-## 📂 Tech Stack
-
-| Layer       | Technology               |
-|-------------|--------------------------|
-| Frontend    | React.js, Tailwind CSS   |
-| Backend     | Django, Django REST Framework |
-| Database    | SQLite / PostgreSQL      |
-| Auth        | Django Auth / JWT        |
-| Styling     | Tailwind CSS             |
-| Deployment  | (Coming Soon)            |
-
----
-
-## 🚀 Features
-
-- 🛍️ Product Listing, Filtering, and Details
-- 🧺 Add to Cart / Remove from Cart
-- 👤 User Authentication & Authorization
-- 📦 Order Management System (Admin + User View)
-- 🧾 Django Admin Dashboard
-- 💬 Scalable API backend with Django REST Framework
-
----
-
-## 🔧 Setup Instructions
-
-### Backend (Django)
+## Explore locally
 
 ```bash
-# Clone the repo
-git clone https://github.com/yourusername/ecom.git
+git clone https://github.com/AnasNihal/ecom.git
 cd ecom
+python -m venv .venv
+source .venv/bin/activate
+```
 
-# Create virtual environment & activate
-python -m venv env
-source env/bin/activate  # or `env\Scripts\activate` on Windows
+Install the project dependencies in the new environment and configure a local database before running the following commands. A reproducible dependency manifest is still needed.
 
-# Install dependencies
-pip install -r requirements.txt
-
-# Run migrations
-python manage.py makemigrations
+```bash
+python manage.py check
 python manage.py migrate
-
-# Create superuser (for admin access)
-python manage.py createsuperuser
-
-# Start the server
 python manage.py runserver
+```
